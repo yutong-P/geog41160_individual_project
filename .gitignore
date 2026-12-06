@@ -1,0 +1,7 @@
+# Original datasets
+data/raw/
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
