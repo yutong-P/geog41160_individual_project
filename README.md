@@ -12,7 +12,7 @@ Global Moran's I is used to examine overall spatial autocorrelation, while Getis
 
 ## 2. Data Sources
 
-**World Bank Global Ship Density**, all ship categories, January 2015 to February 2021. Licence: CC BY 4.0. The global raster is omitted from the submission archive because of its size. In the World Bank Data Catalog, download the ZIP listed as Global Ship Density. Extract shipdensity_global.tif and place it at data/raw/shipdensity_global/shipdensity_global.tif, creating the folder if needed. Actual download date: [add the date from your download record].
+**World Bank Global Ship Density**, all ship categories, January 2015 to February 2021. Licence: CC BY 4.0. The global raster is omitted from the submission archive because of its size. In the World Bank Data Catalog, download the ZIP listed as Global Ship Density. Extract shipdensity_global.tif and place it at data/raw/shipdensity_global/shipdensity_global.tif, creating the folder if needed.
 
 **GSHHG v2.3.7**, high-resolution Level 1 shoreline polygons. Licence: GNU LGPL v3 or later. The shoreline files are included in the submission archive under data/raw/coastline/h/. Keep GSHHS_h_L1.shp and its matching .shx, .dbf and .prj files together. The shapefile distribution is available from the official GSHHG project page.
 
