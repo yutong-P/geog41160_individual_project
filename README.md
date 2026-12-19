@@ -12,10 +12,27 @@ Global Moran's I is used to examine overall spatial autocorrelation, while Getis
 
 ## 2. Data Sources
 
-**World Bank Global Ship Density**, all ship categories, January 2015 to February 2021. Licence: CC BY 4.0. The global raster is omitted from the submission archive because of its size. In the World Bank Data Catalog, download the ZIP listed as Global Ship Density. Extract shipdensity_global.tif and place it at data/raw/shipdensity_global/shipdensity_global.tif, creating the folder if needed.
+**[World Bank – Global Shipping Traffic Density](https://datacatalog.worldbank.org/search/dataset/0037580/global-shipping-traffic-density)**
 
-**GSHHG v2.3.7**, high-resolution Level 1 shoreline polygons. Licence: GNU LGPL v3 or later. The shoreline files are included in the submission archive under data/raw/coastline/h/. Keep GSHHS_h_L1.shp and its matching .shx, .dbf and .prj files together. The shapefile distribution is available from the official GSHHG project page.
+- Coverage: All ship categories, January 2015 to February 2021
+- Spatial resolution: 0.005° × 0.005°
+- Licence: CC BY 4.0
 
+The global raster is excluded from this repository due to its size.
+Download the Global Ship Density ZIP file, extract `shipdensity_global.tif`
+and place it in the following directory:
+
+`data/raw/shipdensity_global/`
+
+**[GSHHG v2.3.7 – Shoreline Data](https://www.soest.hawaii.edu/wessel/gshhg/)**
+
+- Resolution: High-resolution Level 1 shoreline polygons
+- Licence: GNU LGPL v3 or later
+
+Download the shapefile distribution and place `GSHHS_h_L1.shp`
+and its associated `.shx`, `.dbf` and `.prj` files in:
+
+`data/raw/coastline/h/`
 
 
 ## 3. Python Environment
